@@ -1,0 +1,6 @@
+SpeechRecognition
+gTTS
+pygame
+wikipedia
+pyjokes
+pyaudio
